@@ -1,8 +1,7 @@
-
 {
     "ai": {
-        "analysis_concurrency": 2,
-        "enrichment_concurrency": 2,
+        "analysis_concurrency": 5,
+        "enrichment_concurrency": 5,
         "languages": [
             "zh"
         ],
@@ -22,7 +21,7 @@
             }
         ],
         "temperature": 0.3,
-        "throttle_sec": 2
+        "throttle_sec": 0.5
     },
     "collection": {
         "time_window_hours": 24
@@ -117,8 +116,8 @@
         },
         "hackernews": {
             "enabled": true,
-            "fetch_top_stories": 20,
-            "min_score": 100,
+            "fetch_top_stories": 10,
+            "min_score": 150,
             "profile": "tech-news"
         },
         "openbb": {
@@ -140,13 +139,6 @@
                 "name": "Simon Willison",
                 "profile": "tech-news",
                 "url": "https://simonwillison.net/atom/everything/"
-            },
-            {
-                "category": "github-trending",
-                "enabled": true,
-                "name": "GitHub Trending - Daily",
-                "profile": "tech-news",
-                "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
             },
             {
                 "category": "llm-inference",
