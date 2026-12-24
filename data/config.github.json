@@ -102,6 +102,34 @@
         "profile": "tech-news",
         "repo": "akshare",
         "type": "repo_releases"
+      },
+      {
+        "enabled": true,
+        "owner": "ollama",
+        "profile": "tech-news",
+        "repo": "ollama",
+        "type": "repo_releases"
+      },
+      {
+        "enabled": true,
+        "owner": "vllm-project",
+        "profile": "tech-news",
+        "repo": "vllm",
+        "type": "repo_releases"
+      },
+      {
+        "enabled": true,
+        "owner": "anthropics",
+        "profile": "tech-news",
+        "repo": "claude-code",
+        "type": "repo_releases"
+      },
+      {
+        "enabled": true,
+        "owner": "openai",
+        "profile": "tech-news",
+        "repo": "codex",
+        "type": "repo_releases"
       }
     ],
     "google_news": {
@@ -116,8 +144,8 @@
     },
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 5,
-      "min_score": 150,
+      "fetch_top_stories": 30,
+      "min_score": 50,
       "profile": "tech-news"
     },
     "openbb": {
@@ -155,6 +183,34 @@
         "name": "CNBC Finance",
         "profile": "finance-news",
         "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+      },
+      {
+        "category": "ai-tools",
+        "enabled": true,
+        "name": "OpenAI News",
+        "profile": "tech-news",
+        "url": "https://openai.com/news/rss.xml"
+      },
+      {
+        "category": "ai-tools",
+        "enabled": true,
+        "name": "Google DeepMind",
+        "profile": "tech-news",
+        "url": "https://deepmind.google/blog/rss.xml"
+      },
+      {
+        "category": "ai-tools",
+        "enabled": true,
+        "name": "Hugging Face Blog",
+        "profile": "tech-news",
+        "url": "https://huggingface.co/blog/feed.xml"
+      },
+      {
+        "category": "ai-tools",
+        "enabled": true,
+        "name": "GitHub Blog",
+        "profile": "tech-news",
+        "url": "https://github.blog/feed/"
       }
     ],
     "telegram": {
